@@ -27,7 +27,7 @@ O modelo foi treinado por 5 épocas utilizando o otimizador Adam.
 * **Acurácia no Treinamento:** 98,36%
 * **Acurácia no Teste (Mundo Real):** 74,68%
 
-*(Insira aqui as imagens dos gráficos de Acurácia e Loss que geramos no Colab)*
+![Gráficos de Acurácia e Erro do Treinamento](graficos_resultados.png)
 
 **Diagnóstico de Engenharia:**
 A divergência entre a precisão do treinamento e do teste ilustra um caso clássico de **Overfitting**. Com quase 3 milhões de parâmetros matemáticos analisando um dataset de cerca de 5.000 imagens, o modelo apresentou uma capacidade de memorização altíssima dos dados de treino, mas perdeu parte do seu poder de generalização ao enfrentar imagens inéditas de hospitais e equipamentos diferentes. Além disso, o conjunto de validação padrão deste dataset possui apenas 16 imagens, gerando alta variância nas métricas intermediárias.
